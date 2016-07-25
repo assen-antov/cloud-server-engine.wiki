@@ -1,5 +1,3 @@
-#cloud-server-engine
-
 ##Overview
 Cloud Server Engine is a file server implemented as Java servlet. It works over HTTP and in response to POST and GET requests performs operations on server's file system and returns directory listings, file data, etc. in JSON format. This makes building clients in JavaScript a convenient and natural process. 
 
